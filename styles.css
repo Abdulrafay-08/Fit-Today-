@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #000000 0%, #0a1a0f 50%, #001a0a 100%);
+    background-attachment: fixed;
+    color: #e0e0e0;
+    min-height: 100vh;
+    line-height: 1.8;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    background: linear-gradient(to right, #10B981, #34d399);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+}
+
+h2, h3 {
+    color: #34d399;
+}
+
+h2.blinking {
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 40px 0;
+    animation: blink 1.5s infinite;
+    color: #10B981;
+    text-shadow: 0 0 15px rgba(16, 185, 129, 0.5);
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: rgba(20, 20, 20, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    border-radius: 20px;
+    width: 320px;
+    padding: 40px 20px;
+    text-align: center;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(16, 185, 129, 0.2);
+    border-color: #10B981;
+}
+
+.card h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.button {
+    display: inline-block;
+    background: linear-gradient(45deg, #10B981, #059669);
+    color: white;
+    padding: 14px 28px;
+    margin: 10px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+}
+
+.button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.5);
+}
+
+.workout-content, .blog-content {
+    background: rgba(15, 15, 15, 0.7);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px;
+    margin: 40px 0;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+.exercise {
+    display: flex;
+    align-items: center;
+    background: rgba(16, 185, 129, 0.1);
+    padding: 15px;
+    border-radius: 12px;
+    margin: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.exercise:hover {
+    background: rgba(16, 185, 129, 0.2);
+    transform: translateX(10px);
+}
+
+.exercise input[type="checkbox"] {
+    margin-right: 15px;
+    accent-color: #10B981;
+    width: 20px;
+    height: 20px;
+}
+
+.timer {
+    text-align: center;
+    margin: 40px 0;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+    border: 1px solid #10B981;
+}
+
+#countdown {
+    font-size: 3rem;
+    color: #10B981;
+    margin: 20px 0;
+    text-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
+}
+
+input[type="number"] {
+    background: #111;
+    border: 1px solid #10B981;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 80px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin: 30px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+footer {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid rgba(16, 185, 129, 0.3);
+    margin-top: 60px;
+}
+
+footer a {
+    color: #10B981;
+    font-weight: 600;
+}
+
+a {
+    color: #10B981;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+    h1 {
+        font-size: 2.8rem;
+    }
+    h2.blinking {
+        font-size: 2rem;
+    }
+}
